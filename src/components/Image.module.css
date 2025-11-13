@@ -1,0 +1,6 @@
+.image-mask{
+  -webkit-mask-image: radial-gradient(circle at center, transparent 0%, rgba(0, 0, 0, 0.986) 20%);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: 100%;
+}

@@ -1,0 +1,35 @@
+@font-face {
+  font-family: 'zentry';
+  src: url(./assets/fonts/zentry-regular.woff2) format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'circular';
+  src: url(./assets/fonts/circularweb-book.woff2) format('woff2');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'general';
+  src: url(./assets/fonts/general.woff2) format('woff2');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'robertM';
+  src: url(./assets/fonts/robert-medium.woff2) format('woff2');
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'robertR';
+  src: url(./assets/fonts/robert-regular.woff2) format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  /* background-color: #8f8f8f; */
+}
